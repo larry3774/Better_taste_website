@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ronny's Cakes and Pastries — custom cakes, cupcakes, desserts, yoghurt, parfaits and small chops.">
+  <title>Batter Taste Cakes & Pastries</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header class="container nav">
+    <a class="logo" href="#home">Better Taste <small>CAKES &<br>PASTRIES</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+     <nav class="links" id="navLinks">
+     <a class="active" href="#home">HOME</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#services">OUR SERVICES</a>
+      <a href="#menu">MENU</a>
+      <a href="#reviews">REVIEWS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>    
+      <button class="btn" onclick="openOrder()">Order Now</button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Creamy · Delicious · Rich in Vitamins</div>
+        <h1>Better Taste</h1>
+        <h2>cakes and pastries</h2>
+        <div class="script">custom cakes · cupcakes · desserts · small chops</div>
+        <p class="hero-copy">Beautifully made treats for birthdays, celebrations, gifts and every special occasion. Fresh ingredients, expert baking and goodness in every bite.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="openOrder()">Order Now</button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" id="menu">
+    <div class="container strip-grid">
+      <div class="strip-item"><img src="better taste cake.jpeg" alt=""><div><h3>CAKES</h3><p>Beautifully designed cakes for every celebration.</p></div></div>
+      <div class="strip-item"><img src="better taste cupcake 2.jpeg" alt=""><div><h3>CUPCAKES</h3><p>Soft, delicious & perfectly topped.</p></div></div>
+      <div class="strip-item"><img src="better taste small chops.jpeg" alt=""><div><h3>SMALL CHOPS</h3><p>Tasty, crispy & perfect for any occasion.</p></div></div>
+      <div class="strip-item"><img src="item 8.jpeg" alt=""><div><h3>Doughnut</h3><p>Tasty, crispy & perfect for any occasion.</p></div></div>
+
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="servicesContainer">
+      <div class="section-title">
+        <div class="eyebrow">What We Make</div>
+        <h2>Our Services</h2>
+        <p>Choose your favourite treat and let Ronny's make your celebration sweeter.</p>
+      </div>
+      <div class="services">
+        <article class="card"><img src="better taste cake.jpeg" alt="Custom cakes"><div class="card-body"><h3>Custom Cakes</h3><p>Personalised cakes designed around your celebration, theme and colours.</p><a href="#contact">Order a cake →</a></div></article>
+        <article class="card"><img src="better taste cupcake 2.jpeg" alt="Cupcakes"><div class="card-body"><h3>Cupcakes</h3><p>Beautiful cupcakes for parties, gifts, events and everyday cravings.</p><a href="#contact">Place an order →</a></div></article>
+        <article class="card"><img src="better taste small chops 2.jpeg" alt="Small chops"><div class="card-body"><h3>Small Chops</h3><p>Crispy, tasty party favourites prepared fresh for your guests.</p><a href="#contact">Book for an event →</a></div></article>
+        <article class="card"><img src="item 8.jpeg" alt="item 8"><div class="card-body"><h3>Doughnut</h3><p>Crispy, tasty party favourites prepared fresh for your guests.</p><a href="#contact">Book for an event →</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid"></div>
+      <div>
+        <div class="aboutEyebrow">About Better Taste</div>
+        <h2>Good for you. Made for you.</h2>
+        <p>At Better Taste Cakes and Pastries, we create more than just treats — we create memories. From custom cakes to delicious small chops, every order is made with care.</p>
+        <p>We focus on fresh ingredients, beautiful presentation and delicious flavour so your special moments feel even more special.</p>
+        <ul class="checks">
+          <li>High quality & fresh ingredients</li>
+          <li>Hygienically prepared</li>
+          <li>Rich in vitamins & goodness</li>
+          <li>Perfect for every occasion</li>
+          <li>Friendly customer service</li>
+          <li>Fast & reliable delivery</li>
+        </ul>
+        <button class="btn btn-primary" onclick="openOrder()">Let's Make Your Day Sweeter ♥</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="review" id="reviews">
+    <div class="container">
+      <div class="section-title">
+        <div class="eyebrow">Happy Customers</div>
+        <h2 class="eyebrowh2">What Our Customers Say</h2>
+      </div>
+      <div class="services">
+        <article class="card"><div class="card-body"><div style="color:#d81b60;font-size:22px">★★★★★</div><p>“The cake was beautiful and tasted even better. Everyone loved it!”</p><strong>— Happy Customer</strong></div></article>
+        <article class="card"><div class="card-body"><div style="color:#d81b60;font-size:22px">★★★★★</div><p>“The parfait was fresh, creamy and neatly packaged. I will definitely order again.”</p><strong>— Happy Customer</strong></div></article>
+        <article class="card"><div class="card-body"><div style="color:#d81b60;font-size:22px">★★★★★</div><p>“The small chops were a hit at our event. Delicious and perfectly prepared.”</p><strong>— Happy Customer</strong></div></article>
+        <article class="card"><div class="card-body"><div style="color:#d81b60;font-size:22px">★★★★★</div><p>“Excellent service and a gorgeous presentation. Ronny's is highly recommended.”</p><strong>— Happy Customer</strong></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-box">
+        <div class="eyebrow">Contact Us</div>
+        <h3>Let's create something delicious.</h3>
+        <div class="contact-row"><div class="contact-icon">📱</div><div><b>Phone / WhatsApp</b><span>08101620785</span></div></div>
+        <div class="contact-row"><div class="contact-icon">♪</div><div><b>TikTok</b><span>Better_Taste01</span></div></div>
+        <div class="contact-row"><div class="contact-icon">✉</div><div><b>Email</b><span>bettertaste_112200@gmail.com</span></div></div>
+        <button class="btn btn-primary" onclick="openOrder()">Place an Order ♥</button>
+      </div>
+      <div class="contact-box">
+        <div class="eyebrow">Quick Order</div>
+        <h3>Tell us what you need</h3>
+        <form onsubmit="sendOrder(event)">
+          <input class="input" id="name" placeholder="Your name" required>
+          <input class="input" id="phone" placeholder="Phone number" required>
+          <select class="input" id="service" required>
+            <option value="">Select a service</option>
+            <option>Custom Cake</option><option>Cupcakes</option><option>Small Chops</option>
+          </select>
+          <textarea class="input" id="message" placeholder="Tell us about your order, quantity, date and preferred design..." required></textarea>
+          <button class="btn btn-primary" type="submit">Send Order Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <a class="logo" href="#home">Better Taste <small style="color:#fff">CAKES &<br>PASTRIES</small></a>
+    <div>Custom cakes · Cupcakes · Desserts · Small chops</div>
+    <div class="social">
+      <a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="TikTok">♪</a><a href="https://wa.me/2348101620785" aria-label="WhatsApp">◉</a>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 Better Taste Cakes. All Rights Reserved.</div>
+</footer>
+
+<div class="modal" id="orderModal" onclick="if(event.target===this) closeOrder()">
+  <div class="modal-box">
+    <button class="close" onclick="closeOrder()">×</button>
+    <h2>Place Your Order</h2>
+    <p style="color:#665c62;margin-bottom:18px">Fill in your details and we'll help you complete your order on WhatsApp.</p>
+    <form onsubmit="sendOrder(event)">
+      <input class="input" id="mname" placeholder="Your name" required>
+      <input class="input" id="mphone" placeholder="Phone number" required>
+      <select class="input" id="mservice" required>
+        <option value="">Select a service</option>
+        <option>Custom Cake</option><option>Cupcakes</option><option>Yoghurt / Parfait</option><option>Small Chops</option>
+      </select>
+      <textarea class="input" id="mmessage" placeholder="What would you like to order?" required></textarea>
+      <button class="btn btn-primary" type="submit">Continue on WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  
+  function sendOrder(e){
+    e.preventDefault();
+    const prefix = e.target.closest('.modal') ? 'm' : '';
+    const name = document.getElementById(prefix+'name').value;
+    const phone = document.getElementById(prefix+'phone').value;
+    const service = document.getElementById(prefix+'service').value;
+    const message = document.getElementById(prefix+'message').value;
+    const text = `Hello Better Taste Cakes & Pastries!%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0AOrder details: ${encodeURIComponent(message)}`;
+    window.open(`https://wa.me/2348101620785?text=${text}`, '_blank');
+    closeOrder();
+    e.target.reset();
+  }
+
+
+ 
+</script>
+</body>
+</html>
