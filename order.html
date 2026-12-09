@@ -1,0 +1,138 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Better Taste Cakes and Pastries — custom cakes, cupcakes and desserts.">
+  <title>Batter Taste Cakes & Pastries</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <section class="section order-layout">
+    <form class="form-card" id="order-form">
+
+    <h2>Order details</h2>
+
+    <label for="orderName">Full name *</label>
+    <input id="orderName" name="name" required autocomplete="name">
+
+    <label for="orderPhone">Phone number *</label>
+    <input id="orderPhone" name="phone" type="tel" required autocomplete="tel">
+
+    <label for="orderEmail">Email (optional)</label>
+    <input id="orderEmail" name="email" type="email" autocomplete="email">
+
+    <label for="orderProduct">Choose a product *</label>
+    <select id="orderProduct" name="product" required>
+      <option value="">Select a product</option>
+      <option>Custom cake</option>
+      <option>Chocolate cake</option>
+      <option>Cupcakes</option>
+      <option>Pastries / small chops</option>
+      <option>Yoghurt</option>
+      <option>Parfait</option>
+      <option>Tigernut drink</option>
+    </select>
+
+    <label for="orderQuantity">Quantity *</label>
+    <input id="orderQuantity" name="quantity" type="number" min="1" value="1" required>
+
+    <label for="orderSize">Size / flavour (if applicable)</label>
+    <input id="orderSize" name="size" placeholder="e.g. 8-inch vanilla cake">
+
+    <label for="orderAddress">Delivery address *</label>
+    <textarea id="orderAddress" name="address" rows="3" required></textarea>
+
+    <label for="orderDate">Preferred delivery date *</label>
+    <input id="orderDate" name="date" type="date" required>
+
+    <label for="orderRequests">Special requests (optional)</label>
+    <textarea id="orderRequests" name="requests" rows="3"
+      placeholder="Colours, inscription, toppings..."></textarea>
+
+    <button class="button button-primary full-width" type="submit" id="orderSubmit">
+      Send Order to WhatsApp
+    </button>
+
+    <p class="form-note" id="orderStatus" role="status" aria-live="polite">
+      Complete the form to send your order to Better Taste.
+    </p>
+
+  </form>
+  </section>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+  const orderForm = document.getElementById("order-form");
+  const orderStatus = document.getElementById("orderStatus");
+  const orderDate = document.getElementById("orderDate");
+
+  if (!orderForm) return;
+
+  const today = new Date();
+  const localToday = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, "0"),
+    String(today.getDate()).padStart(2, "0")
+  ].join("-");
+
+  orderDate.min = localToday;
+
+  orderForm.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    if (!orderForm.checkValidity()) {
+      orderForm.reportValidity();
+      return;
+    }
+
+    const name = document.getElementById("orderName").value.trim();
+    const phone = document.getElementById("orderPhone").value.trim();
+    const email = document.getElementById("orderEmail").value.trim();
+    const product = document.getElementById("orderProduct").value;
+    const quantity = document.getElementById("orderQuantity").value;
+    const size = document.getElementById("orderSize").value.trim();
+    const address = document.getElementById("orderAddress").value.trim();
+    const date = document.getElementById("orderDate").value;
+    const requests = document.getElementById("orderRequests").value.trim();
+
+    const message = `
+NEW ORDER - BETTER TASTE CAKES AND PASTRIES
+
+CUSTOMER DETAILS
+Full Name: ${name}
+Phone Number: ${phone}
+Email: ${email || "Not provided"}
+
+ORDER DETAILS
+Product: ${product}
+Quantity: ${quantity}
+Size / Flavour: ${size || "Not specified"}
+
+DELIVERY DETAILS
+Delivery Address: ${address}
+Preferred Delivery Date: ${date}
+
+SPECIAL REQUESTS
+${requests || "None"}
+
+Thank you for choosing Better Taste Cakes and Pastries!
+    `.trim();
+
+    const whatsappNumber = "2348101620785";
+
+    const whatsappURL =
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    orderStatus.textContent = "Opening WhatsApp with your order details...";
+
+    window.location.href = whatsappURL;
+
+  });
+
+});
+  </script>
+  
